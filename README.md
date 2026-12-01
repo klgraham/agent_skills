@@ -51,7 +51,7 @@ After installing or updating a plugin during a session, run `/reload-plugins` in
 
 | Plugin | Skills |
 |---|---|
-| `obsidian-toolkit` | `obsidian-plugin`, `obsidian-theme`, `research-digest`, `annotated-equations` |
+| `obsidian-toolkit` | `obsidian-plugin`, `obsidian-theme`, `research-digest`, `annotated-equations`, `obsidian-memory` |
 | `systems-thinking` | `systems-thinking` |
 | `code-review` | `concurrency-code-review` |
 | `skill-development` | `transcript-skill-miner` |
@@ -64,6 +64,8 @@ Claude namespaces installed skills by plugin. For example, invoke `/code-review:
 Use `/obsidian-toolkit:research-digest` with a paper URL, DOI, or PDF to draft the body or a full Obsidian source note with evidence locators. The [research-digest skill](skills/research-digest/SKILL.md) also works without a vault template.
 
 Use `/obsidian-toolkit:annotated-equations` to label LaTeX terms in a note. The [annotated-equations skill](skills/annotated-equations/SKILL.md) checks the target vault for the plugin and falls back to standard Obsidian math if it cannot verify enablement.
+
+Use `/obsidian-toolkit:obsidian-memory` to recall or save project knowledge across sessions. Set `OBSIDIAN_KB_DIR` in the agent's environment to the memory folder inside your vault. The [memory skill](skills/obsidian-memory/SKILL.md) assumes the [official Obsidian skills](https://github.com/obsidianmd/obsidian-skills) are installed.
 
 ### Update Claude plugins
 
