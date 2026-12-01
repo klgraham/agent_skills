@@ -65,7 +65,7 @@ Use `/obsidian-toolkit:research-digest` with a paper URL, DOI, or PDF to draft t
 
 Use `/obsidian-toolkit:annotated-equations` to label LaTeX terms in a note. The [annotated-equations skill](skills/annotated-equations/SKILL.md) checks the target vault for the plugin and falls back to standard Obsidian math if it cannot verify enablement.
 
-Use `/obsidian-toolkit:obsidian-memory` to recall or save project knowledge across sessions. Set `OBSIDIAN_KB_DIR` in the agent's environment to the memory folder inside your vault. The [memory skill](skills/obsidian-memory/SKILL.md) assumes the [official Obsidian skills](https://github.com/obsidianmd/obsidian-skills) are installed.
+Use `/obsidian-toolkit:obsidian-memory` to recall or save project knowledge across sessions. Set `OBSIDIAN_KB_DIR` in the agent's environment to the memory folder inside your vault. The skill lists the Obsidian skills it assumes are installed and defines a tagged Markdown format for recording decisions, evidence, and revisions. [Read the memory skill](skills/obsidian-memory/SKILL.md).
 
 ### Update Claude plugins
 
