@@ -11,8 +11,6 @@ description: >-
 
 Before you credit a claim, limit, or requirement to a library, system, or person, verify where it actually comes from.
 
-A wrong attribution looks like a fact, and it spreads. It also leads to wrong decisions, like rejecting a tool for a requirement it doesn't have.
-
 ## Worked example
 
 This is an illustrative example. A post shows how to use a library, and its example calls AWS Bedrock. A quick summary says "the library requires AWS." That's wrong. Bedrock was only the model provider the example's author chose. The library itself ran locally and supported other providers.

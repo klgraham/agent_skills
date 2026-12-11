@@ -9,14 +9,6 @@ description: >-
 
 # Test real behavior
 
-Tests should correspond to meaningful scenarios. Run examples and integration paths; measure representative workloads under comparable conditions.
-
-> what real-world scenario is that test checking?
-
-Keep verification procedures executable, current, and committed. A fix should improve the project's ability to catch the same problem again.
-
-> Never leave an updated verify skill uncommitted
-
 ## Heuristics
 
 - For every test, be able to answer the question: what real-world scenario is it checking? If the answer is "that this function calls that function," rewrite or delete it.

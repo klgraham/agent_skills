@@ -9,10 +9,6 @@ description: >-
 
 # One authoritative representation
 
-Avoid duplicate schema definitions, competing canonical stores, and repeated parsing or validation. Use meaningful types and small abstractions that clarify the domain and improve maintainability.
-
-When a concept has two definitions, they drift, and a reader can't tell which one wins.
-
 ## Heuristics
 
 - Before adding a definition, search for an existing one: the same field names, the same enum values, the same regex, the same table.

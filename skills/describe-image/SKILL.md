@@ -1,6 +1,6 @@
 ---
 name: describe-image
-description: Convert an attached or referenced image into a faithful, detailed plain-text description suitable as a text-to-image prompt. Use when a user wants to recreate, reconstruct, reverse-prompt, or closely match a photograph, illustration, render, poster, frame, or other visual. Analyze composition, subject appearance and pose, environment, lighting with estimated color temperature in Kelvin, palette, camera or rendering characteristics, and style; reconcile any user-provided description with visible evidence; independently validate people with a Fair Witness subagent; omit watermarks and unsupported embellishment; and return only the final description.
+description: Write a detailed plain-text reconstruction prompt for an attached or referenced image. Use for reverse prompting or closely matching a source visual, including reconciling a draft description with visible evidence.
 ---
 
 # Describe Image

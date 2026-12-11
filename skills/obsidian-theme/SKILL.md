@@ -5,11 +5,9 @@ description: Create and publish Obsidian themes using CSS. Use when the user wan
 
 # Obsidian Theme Development
 
-Obsidian themes are single-file CSS packages. All styles go in `theme.css`. The theme repository also contains `manifest.json`, `versions.json`, and optional automation scripts.
-
 ## Workflow
 
-### 1. Setup Repository
+### New themes
 
 Use [obsidianmd/obsidian-sample-theme](https://github.com/obsidianmd/obsidian-sample-theme) as the template. Clone it, then update `manifest.json`:
 
@@ -30,7 +28,7 @@ Verify `versions.json` maps the theme version to the minimum compatible Obsidian
 }
 ```
 
-### 2. Design the Theme
+### Design and test
 
 **All CSS goes in `theme.css` at the repository root.** No build step required—plain CSS only.
 
@@ -81,7 +79,7 @@ See `references/css-variables.md` for the full variable reference organized by c
 
 Use the Obsidian developer console (Cmd+Option+I / Ctrl+Shift+I) to inspect elements and find the right selectors.
 
-### 3. Publish to the Community Gallery
+### Community submission
 
 **Prepare a screenshot:**
 - File name: anything (e.g., `screenshot.png`)
@@ -108,20 +106,12 @@ Edit `community-themes.json` and add an entry:
 
 `modes` should list `"dark"` and/or `"light"` depending on what your theme supports.
 
-### 4. Release New Versions
+### Version updates
 
 1. Update the version in `manifest.json`
-2. Run `npm run version` to sync `versions.json` automatically (uses `version-bump.mjs`)
+2. Map the new version to its minimum compatible app version in `versions.json`. Use `npm run version` if the project provides that script.
 3. Create a new GitHub Release with the new tag
 4. Upload the updated `manifest.json` and `theme.css` as assets
-
-`versions.json` must be updated for each release so users on older Obsidian versions don't get incompatible updates:
-```json
-{
-  "1.0.0": "1.0.0",
-  "1.1.0": "1.0.0"
-}
-```
 
 ## Key Selectors
 
@@ -140,7 +130,3 @@ Edit `community-themes.json` and add an entry:
 | Links | `.internal-link`, `.external-link` |
 | Callouts | `.callout` |
 | Checkboxes | `.task-list-item-checkbox` |
-
-## Resources
-
-- **`references/css-variables.md`**: Full reference of Obsidian CSS variables organized by category (colors, typography, spacing, components). Read when designing a theme or looking up specific variables.
