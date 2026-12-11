@@ -9,10 +9,6 @@ description: >-
 
 # Pragmatic exceptions
 
-Be pragmatic. It is sometimes okay to accept breaking changes for fresh installations, justified unsafe code for performance, and exceptions to normal branch and CI workflows. Understand and justify tradeoffs rather than enforce rules regardless of context.
-
-These exceptions depend on context. The current task, repository, users, and data determine which tradeoff is appropriate.
-
 ## Heuristics
 
 - Before applying or enforcing a principle, ask what it protects in this context. If that thing isn't at stake, the rule may not apply.

@@ -1,6 +1,6 @@
 ---
 name: transcript-skill-miner
-description: Analyze a current or recent Codex or Claude Code session transcript to find repeated, generalizable tool-use patterns that should become reusable skills, scripts, or references, especially patterns that cause repeated shell, Python, or approval prompts. Use when the user asks to mine a transcript, find skill opportunities, reduce approval prompts, identify recurring automation, or asks what skills they should create. Also use when the user explicitly says they repeatedly perform or approve the same workflow.
+description: Mine Codex or Claude Code session transcripts for reusable skills, scripts, and references. Use to identify recurring workflows, repeated tool approvals, or skill opportunities from session history.
 ---
 
 # Transcript Skill Miner

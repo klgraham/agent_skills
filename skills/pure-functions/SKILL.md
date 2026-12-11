@@ -8,8 +8,6 @@ description: >-
 
 # Pure functions
 
-Prefer pure functions when useful, as they make testing straightforward.
-
 A pure function returns the same output for the same input and does nothing else. You can test it with a table of inputs and expected outputs, with no setup, mocks, or cleanup.
 
 ## Heuristics

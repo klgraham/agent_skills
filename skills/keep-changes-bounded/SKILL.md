@@ -9,10 +9,6 @@ description: >-
 
 # Keep changes bounded
 
-Use coherent issues, acceptance criteria, sensible commits, and appropriate branches. Keep generated output and machine-specific clutter out of history. Defer unrelated extensions to follow-up issues.
-
-A reviewer can only judge what they can hold in their head. Bound the change so the review is real.
-
 ## Heuristics
 
 - Start from an issue or a written goal with acceptance criteria. If there isn't one, write the criteria down before coding.

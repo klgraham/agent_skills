@@ -9,10 +9,6 @@ description: >-
 
 # Justify the change
 
-Explain why the change deserves to exist. What problem does it solve? How does it improve the repo or the user experience? Explain the design choices.
-
-A diff shows what changed. Only the author can say why. A change that can't be justified is probably not worth the reviewer's time, or the codebase's.
-
 ## Before writing code
 
 - State the problem in one or two sentences, in terms of a user, a failure, or a cost. "Refactor X" is an action, not a problem.
