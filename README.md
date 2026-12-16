@@ -51,7 +51,7 @@ After installing or updating a plugin during a session, run `/reload-plugins` in
 
 | Plugin | Skills |
 |---|---|
-| `obsidian-toolkit` | `obsidian-plugin`, `obsidian-theme`, `research-digest`, `annotated-equations`, `obsidian-memory` |
+| `obsidian-toolkit` | `obsidian-plugin`, `obsidian-theme`, `research-digest`, `annotated-equations`, `obsidian-memory`, `obsidian-system-inquiry` |
 | `systems-thinking` | `systems-thinking` |
 | `code-review` | `concurrency-code-review` |
 | `skill-development` | `transcript-skill-miner` |
@@ -66,6 +66,8 @@ Use `/obsidian-toolkit:research-digest` with a paper URL, DOI, or PDF to draft t
 Use `/obsidian-toolkit:annotated-equations` to label LaTeX terms in a note. The [annotated-equations skill](skills/annotated-equations/SKILL.md) checks the target vault for the plugin and falls back to standard Obsidian math if it cannot verify enablement.
 
 Use `/obsidian-toolkit:obsidian-memory` to recall or save project knowledge across sessions. Set `OBSIDIAN_KB_DIR` in the agent's environment to the memory folder inside your vault. The skill lists the Obsidian skills it assumes are installed and defines a tagged Markdown format for recording decisions, evidence, and revisions. [Read the memory skill](skills/obsidian-memory/SKILL.md).
+
+Use `/obsidian-toolkit:obsidian-system-inquiry What would break if we removed this approval step?` to answer a systems question from your notes. The [skill](skills/obsidian-system-inquiry/SKILL.md) returns a source-linked map and a proposed check. K-Plex is optional, and the vault stays read-only unless you ask for edits.
 
 ### Update Claude plugins
 

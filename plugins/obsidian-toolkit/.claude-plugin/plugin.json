@@ -1,6 +1,6 @@
 {
   "name": "obsidian-toolkit",
-  "description": "Build Obsidian plugins and themes, annotate equations, turn papers into source notes, and use a vault folder as agent memory.",
+  "description": "Build Obsidian plugins and themes, annotate equations, turn papers into source notes, use vault memory, and answer systems questions from notes.",
   "author": {
     "name": "Ken Graham"
   },
