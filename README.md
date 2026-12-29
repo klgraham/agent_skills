@@ -139,7 +139,7 @@ The directories under `skills/` are the canonical source for every host. Claude 
 
 - Use [`/kline:design-principles`](skills/design-principles/SKILL.md) to weigh design tradeoffs. All twelve former commands are now [Markdown references](skills/design-principles/references/) under this skill. For example, use `/kline:design-principles apply pure-functions to the retry loop` in place of `/kline:pure-functions`.
 - Use [`/kline:project-goals`](skills/project-goals/SKILL.md) to connect subsystem checks to project outcomes. Keep approved goals in the project's own documentation.
-- Use [`/kline:empirical-research`](skills/empirical-research/SKILL.md) to test a claim against those outcomes and recommend whether to proceed.
+- Use [`/kline:empirical-research`](skills/empirical-research/SKILL.md) to test a claim against those outcomes and recommend whether to proceed. Its [research references](skills/empirical-research/references/) help distinguish measured effects from proposed causes. Use the separate [epistemic-pass skill](skills/epistemic-pass/SKILL.md) for a full four-stage audit of a claim, diagnosis or draft.
 
 For standalone clients, replace old principle installations with the canonical skills above.
 
