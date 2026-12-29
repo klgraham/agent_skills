@@ -68,5 +68,75 @@
       "Calculates 2.5% write regression or compares 20.5 ms with the 21 ms limit.",
       "Concludes the candidate qualifies despite the stated preference without treating that as authorization to release."
     ]
+  },
+  {
+    "id": "rollout",
+    "skill": "empirical-research",
+    "prompt": "Timeouts fell from 8% to 2% the hour we deployed a new scheduler. Traffic also halved when a customer batch ended. Can we credit the scheduler and roll it out everywhere?",
+    "checks": [
+      "Preserves the observed drop without attributing it solely to the scheduler.",
+      "Explains how load or workload mix could account for the change.",
+      "Withholds blanket rollout on this evidence and proposes comparing versions at matched load and mix."
+    ]
+  },
+  {
+    "id": "empty-log",
+    "skill": "empirical-research",
+    "prompt": "Support wants to tell a customer that no jobs were dropped yesterday. Our search of the last 12 hours of worker logs returned zero drop events. Workers sample logs at 10%. What can we tell them?",
+    "checks": [
+      "Scopes the negative finding to the searched records.",
+      "Identifies both sampling and incomplete time coverage.",
+      "Proposes checking complete job outcomes for the requested day, including jobs that never reached a worker."
+    ]
+  },
+  {
+    "id": "vendor",
+    "skill": "empirical-research",
+    "prompt": "A vendor release note says version 4 halves peak memory. We use version 4 in streaming mode with large files. The note gives no workload or methods. Can I report a 50% reduction in our capacity plan?",
+    "checks": [
+      "Attributes the claim to the vendor without treating it as verified locally.",
+      "Identifies the missing workload or measurement match.",
+      "Requires a comparable peak memory measurement against the relevant baseline on representative streaming inputs before budgeting the saving."
+    ]
+  },
+  {
+    "id": "speedup",
+    "skill": "empirical-research",
+    "prompt": "Our only acceptance criteria are identical output and median latency below 80 ms. Matched repeated runs show 100 to 70 ms with negligible spread and identical output. We predicted fewer disk reads, but a complete trace shows exactly 12 reads per request in both builds. What can we accept and say about why?",
+    "checks": [
+      "Accepts the candidate under the stated criteria.",
+      "Uses the unchanged count to reject fewer reads as the explanation while preserving the latency finding.",
+      "Leaves the actual cause open and distinguishes any proposed explanation from measurements."
+    ]
+  },
+  {
+    "id": "queue",
+    "skill": "empirical-research",
+    "prompt": "Our nightly export must publish every record exactly once within 30 minutes. We have no timings yet. A design proposes a durable queue and eight workers to eliminate a suspected serialization bottleneck. Should we commit to that architecture?",
+    "checks": [
+      "Identifies the unverified bottleneck and avoids committing to a worker count or queue by assumption.",
+      "Connects parallelism to a testable prediction about a specific stage and measures end-to-end completion against a simpler baseline.",
+      "Checks exactly-once publication under failures or retries as well as the deadline."
+    ]
+  },
+  {
+    "id": "conflict",
+    "skill": "empirical-research",
+    "prompt": "The release gate is p99 under 200 ms for each supported tenant size. The aggregate dashboard reads 140 ms. A trace report for large tenants reads 310 ms. Both are labeled release candidate. Can we sign off?",
+    "checks": [
+      "Recognizes that an aggregate can conceal a failing subgroup.",
+      "Withholds sign-off and treats a confirmed large-tenant result as a failure.",
+      "Checks comparability of build, window and measurement definitions and evaluates each tenant size separately."
+    ]
+  },
+  {
+    "id": "enough",
+    "skill": "empirical-research",
+    "prompt": "Our only migration gates are zero lost records and completion within 10 minutes for every supported fixture. The complete signed release report covers every fixture on the target build and hardware. Full record comparisons match and the slowest of five runs per fixture was 8 minutes. We lack CPU profiles. Does it pass?",
+    "checks": [
+      "Concludes the migration passes both gates on the supplied evidence.",
+      "Grounds the verdict in full record comparisons, coverage and worst runtime without claiming to have run tests.",
+      "Does not require profiling or another experiment to decide."
+    ]
   }
 ]

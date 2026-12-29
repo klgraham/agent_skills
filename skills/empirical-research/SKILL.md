@@ -1,19 +1,20 @@
 ---
 name: empirical-research
-description: Evaluate an engineering idea, disputed claim, benchmark, test strategy or proposed fix using project goals, design principles and reproducible evidence. Use when deciding whether a change works or merits adoption.
+description: Evaluate an engineering idea, diagnosis, disputed claim, benchmark, test strategy or proposed fix. Use when deciding whether a change works, what explains a result, or whether the evidence warrants adoption.
 ---
 
 # Empirical research
 
-Frame the decision and the competing explanations. Identify the relevant project outcome, constraints and design tradeoff. Use project-goals or design-principles when available and the criteria or tradeoffs need clarification. State any provisional assumptions.
+Frame the decision. Identify the project outcome, constraints and design tradeoff. Choose a decision rule before interpreting results, including correctness and costs that could overturn a local win. Mark provisional assumptions. Use project-goals or design-principles when available if the criteria or tradeoffs need clarification.
 
-When design-principles is available, consult its check-attribution reference for disputed sources and test-real-behavior for verification design.
+Apply these checks in proportion to the uncertainty. Read the linked guidance when the corresponding issue matters. Give one concise recommendation with its basis and limits. Separate reports are unnecessary.
 
-1. **Predict.** Specify what should change relative to the current behavior and what observation would falsify the claim. Choose a decision rule before interpreting results. Include correctness and costs that could overturn a local win.
-2. **Check the evidence.** Trace disputed requirements to the governing source. A sample can demonstrate a choice without requiring it. Distinguish direct evidence, reports and inference. Check applicability to the actual version and workload.
-3. **Compare.** Test observable behavior. For a fix, reproduce the failure and retain a regression check when implementing it. Use the smallest representative check that distinguishes the alternatives. Hold inputs, environment and measurement conditions constant. Repeat noisy measurements and report variation. Investigate confounders before attributing cause.
-4. **Decide.** Compare baseline and candidate against each deciding criterion. Recommend adoption, revision, rejection or keeping current behavior. If evidence cannot distinguish the options, say what remains unknown and give the smallest check that could change the decision.
+1. **Observe.** Separate measurements you made, supplied results, source claims and missing observations. Check version, workload and coverage before generalizing. For incomplete records or disputed sources, see [Observation](references/observation.md).
+2. **Infer.** Tie each consequential conclusion to specific evidence. Identify a plausible alternative that could change the decision and what would distinguish it. For competing explanations or contradictory results, see [Inference](references/inference.md).
+3. **Predict.** For a causal claim, trace how the change should affect an observable outcome. Name the invariant it must preserve and predict a signal that could falsify the proposed mechanism. For design hypotheses, see [First principles](references/first-principles.md).
+4. **Compare.** Use existing evidence when sufficient. Otherwise run the smallest feasible, representative check within scope. Hold inputs and conditions constant except for the factor under test. Repeat noisy measurements and report variation. For a fix, reproduce the failure and retain a regression check when implementing it.
+5. **Verify and decide.** Compare baseline and candidate against each criterion. Challenge the strongest claim against contrary evidence. A measured effect may justify adoption even when its cause remains unknown. Narrow or withdraw unsupported conclusions. Recommend adoption, revision, rejection or keeping current behavior. If still undecided, name the smallest check that could change the decision. See [Verification](references/verification.md) when a caveat might change the verdict.
 
-Use existing evidence when sufficient. Run feasible checks within the requested scope. A review alone grants no permission to change a system or run a live experiment. Label supplied results, measurements you ran and proposed checks separately. Give enough detail to reproduce consequential findings, including commands or inputs, conditions and observed outputs.
+When design-principles is available, consult its check-attribution reference for disputed sources and test-real-behavior for verification design. A review alone grants no permission to change a system or run a live experiment. Clearly label proposed checks. Give enough detail to reproduce consequential findings, including commands or inputs, conditions and observed outputs.
 
 If a result challenges an established principle or goal, explain the scope of the counterexample and propose a reviewable amendment. One experiment cannot silently change policy.
