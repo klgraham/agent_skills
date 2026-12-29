@@ -1,12 +1,3 @@
----
-name: test-real-behavior
-description: >-
-  Use when writing, reviewing, or keeping tests, benchmarks, or verification
-  procedures, or when deciding whether a fix is done. Tests should check
-  meaningful real-world scenarios, and every fix should leave behind
-  committed, executable verification that catches the same problem again.
----
-
 # Test real behavior
 
 ## Heuristics
@@ -29,4 +20,4 @@ description: >-
 - Fixing a bug without leaving anything behind that would catch it again.
 - Updating a verify skill, script, or checklist and leaving it uncommitted.
 
-When this skill shaped your work, name the principle you applied ("test-real-behavior") and the decision it changed. For example: "replaced a mock-only test with an integration test of the CLI path and committed it with the fix".
+When this principle shaped your work, name the principle you applied ("test-real-behavior") and the decision it changed. For example: "replaced a mock-only test with an integration test of the CLI path and committed it with the fix".

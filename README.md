@@ -57,7 +57,7 @@ After installing or updating a plugin during a session, run `/reload-plugins` in
 | `skill-development` | `transcript-skill-miner` |
 | `zig-programming` | `zig-programming` |
 | `epistemic-pass` | `epistemic-pass` |
-| `kline` | `check-attribution`, `flow-and-conveyance`, `hide-incidental-complexity`, `justify-the-change`, `keep-changes-bounded`, `one-authoritative-representation`, `open-information`, `pragmatic-exceptions`, `pure-functions`, `simple-not-easy`, `test-real-behavior`, `values-not-places` |
+| `kline` | `design-principles`, `project-goals`, `empirical-research` |
 
 Claude namespaces installed skills by plugin. For example, invoke `/code-review:concurrency-code-review` to audit concurrent code.
 
@@ -134,6 +134,20 @@ README.md
 ```
 
 The directories under `skills/` are the canonical source for every host. Claude plugin skill entries are relative symlinks to those canonical directories. Claude Code dereferences same-marketplace links when it copies a plugin into its cache, so each installed plugin remains self-contained without maintaining duplicate skill copies.
+
+## Kline
+
+- Use [`/kline:design-principles`](skills/design-principles/SKILL.md) to weigh design tradeoffs. All twelve former commands are now [Markdown references](skills/design-principles/references/) under this skill. For example, use `/kline:design-principles apply pure-functions to the retry loop` in place of `/kline:pure-functions`.
+- Use [`/kline:project-goals`](skills/project-goals/SKILL.md) to connect subsystem checks to project outcomes. Keep approved goals in the project's own documentation.
+- Use [`/kline:empirical-research`](skills/empirical-research/SKILL.md) to test a claim against those outcomes and recommend whether to proceed.
+
+For standalone clients, replace old principle installations with the canonical skills above.
+
+### Evaluate Kline decisions
+
+Run `python3 evals/kline/eval.py` to list cases or append a case ID to print one prompt. Give each prompt alone to a fresh agent with access to the skills. Keep the case file and grading criteria out of its context. Save each response as `<case-id>.txt` in a temporary directory.
+
+Run `python3 evals/kline/eval.py --grade /path/to/answers` to review the responses against the rubric. Judge the decision and evidence, allowing equivalent reasoning. Missing answers and failed checks produce a nonzero exit. To compare revisions, hold the model and prompts fixed and grade without seeing which revision produced each answer.
 
 ## Systems thinking
 

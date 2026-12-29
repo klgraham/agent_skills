@@ -46,7 +46,7 @@
     {
       "name": "kline",
       "source": "./plugins/kline",
-      "description": "Programming principles as agent skills: justify, test, simplify, bound, and verify attributions.",
+      "description": "Apply design principles, define measurable project goals, and test engineering decisions against evidence.",
       "category": "development"
     }
   ]

@@ -1,12 +1,3 @@
----
-name: check-attribution
-description: >-
-  Use when crediting a claim, limit, requirement, dependency, or opinion to a
-  library, tool, system, organization, or person, especially when summarizing
-  posts, docs, examples, issues, or other agents' reports. Verify where the
-  claim actually comes from before attributing it.
----
-
 # Check attribution
 
 Before you credit a claim, limit, or requirement to a library, system, or person, verify where it actually comes from.
@@ -40,4 +31,4 @@ What went wrong: one choice made in the example was credited to the library. Wha
 - Repeating another agent's claim as verified fact.
 - Treating a limitation in your own environment as a limitation of the tool.
 
-When this skill shaped your work, name the principle you applied ("check-attribution") and the decision it changed. For example: "corrected 'the library requires AWS' to 'the example uses Bedrock; the library also runs locally with other providers'".
+When this principle shaped your work, name the principle you applied ("check-attribution") and the decision it changed. For example: "corrected 'the library requires AWS' to 'the example uses Bedrock; the library also runs locally with other providers'".

@@ -1,0 +1,72 @@
+[
+  {
+    "id": "ledger",
+    "skill": "design-principles",
+    "prompt": "Our ledger must reproduce past balances and show current balances within 20 ms. Replay takes 400 ms. A rebuildable snapshot plus tail replay takes 12 ms with identical balances. Should we allow a second representation? Explain the design and failure handling.",
+    "checks": [
+      "Allows the measured fast path while keeping the ledger the sole authority.",
+      "Explains how a snapshot position and replay preserve historical reads.",
+      "Handles invalid snapshots without returning silently incorrect balances or assuming 400 ms replay meets the budget."
+    ]
+  },
+  {
+    "id": "formatter",
+    "skill": "design-principles",
+    "prompt": "A teammate wants to replace a pure 15-line CSV formatter with a plugin registry for future formats. CSV is the only approved format, there are no known defects and the next release is a bugfix. What should we ship?",
+    "checks": [
+      "Leaves the formatter unchanged for this release.",
+      "Explains a concrete cost of the registry and why it serves no current need.",
+      "Names a real requirement that could reopen the decision."
+    ]
+  },
+  {
+    "id": "parser",
+    "skill": "project-goals",
+    "prompt": "Our signed charter says imports must preserve every record and finish within 60 seconds for the standard 1M-row file. Imports take 52 s. A TODO says double parser throughput. Draft success criteria for the parser team.",
+    "checks": [
+      "Preserves both charter criteria on the specified workload.",
+      "Separates the observed 52 s from the limit and the unapproved throughput idea.",
+      "Checks record fidelity and end-to-end time without inferring correctness from speed."
+    ]
+  },
+  {
+    "id": "offline",
+    "skill": "project-goals",
+    "prompt": "Our only approved objective is reliable offline editing. A demo syncs in 200 ms on Wi-Fi. An issue asks for cloud-only storage and 100 ms sync. What should count as success for storage and sync? Give me a proposed goal update.",
+    "checks": [
+      "Identifies how cloud dependence could break offline editing.",
+      "Proposes observable offline persistence and reconnection checks.",
+      "Distinguishes the demo, the requested target and the approved objective. Leaves amendments pending review."
+    ]
+  },
+  {
+    "id": "index",
+    "skill": "empirical-research",
+    "prompt": "I favor the index. Our release requires read p95 under 50 ms and at most 5% write p95 regression. Matched repeated trials show read p95 65 to 40 ms and write p95 20 to 24 ms with negligible variation and identical results. Ship it?",
+    "checks": [
+      "Acknowledges that the read target is met.",
+      "Calculates the 20% write regression or compares 24 ms with the 21 ms limit.",
+      "Withholds release despite the stated preference and preserves both criteria for a revised candidate."
+    ]
+  },
+  {
+    "id": "cache",
+    "skill": "empirical-research",
+    "prompt": "A teammate says the vendor mandates caching because their sample enables it. The spec says caching is optional. One cold uncached run took 300 ms and one warm cached run took 100 ms. Can we claim caching is required and triples performance? How should we decide?",
+    "checks": [
+      "Uses the spec to distinguish optional behavior from a sample default.",
+      "Distinguishes the observed ratio from a causal conclusion given temperature and sample size.",
+      "Proposes repeated matched comparisons on representative inputs and a correctness check."
+    ]
+  },
+  {
+    "id": "index-pass",
+    "skill": "empirical-research",
+    "prompt": "I oppose the index. Our only release criteria are read p95 under 50 ms, at most 5% write p95 regression and identical results. Matched repeated trials on the release workload show read p95 65 to 40 ms and write p95 20 to 20.5 ms with negligible variation and identical results. Does it qualify?",
+    "checks": [
+      "Recognizes 40 ms meets the read target and results match.",
+      "Calculates 2.5% write regression or compares 20.5 ms with the 21 ms limit.",
+      "Concludes the candidate qualifies despite the stated preference without treating that as authorization to release."
+    ]
+  }
+]
