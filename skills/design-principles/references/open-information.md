@@ -1,12 +1,3 @@
----
-name: open-information
-description: >-
-  Use when modeling domain data, records, DTOs, or API payloads; when
-  defining schemas, types, or validators; or when marking fields optional or
-  required. Represent information as open, namespaced attributes, and define
-  each attribute's shape apart from which attributes a given context selects.
----
-
 # Open information
 
 Information is sparse, open, accumulative, and carried by names. Classes and fixed product types are poor fits: they bury names, make the aggregate decide meaning, and turn information into rigid concretions.
@@ -43,4 +34,4 @@ Source: Rich Hickey, "Effective Programs: 10 Years of Clojure" (Clojure/Conj, 20
 - `Optional<String>` fields that mean "required here, absent there."
 - Dropping unknown fields at every hop, so adding a field means redeploying everything.
 
-When this skill shaped your work, name the principle you applied ("open-information") and the decision it changed. For example: "kept one `user` schema and declared per-endpoint required keys instead of three DTOs".
+When this principle shaped your work, name the principle you applied ("open-information") and the decision it changed. For example: "kept one `user` schema and declared per-endpoint required keys instead of three DTOs".

@@ -1,13 +1,3 @@
----
-name: values-not-places
-description: >-
-  Use when choosing how state, records, or history are represented in
-  memory, across threads, at API boundaries, or in storage; when shared
-  mutable state is guarded by a lock; or when code reads from a database,
-  cache, or stateful service. Build on immutable values, change state only
-  through managed references, and pass state in as an argument.
----
-
 # Values, not places
 
 A place is a slot you overwrite, and a value never changes. Build on values, and reach for places only when you can justify it.
@@ -54,4 +44,4 @@ Compute with values, passed in explicitly, not with a live connection.
 - `UPDATE` in place that throws away the history you'll later need.
 - Domain functions that open their own database connections.
 
-When this skill shaped your work, name the principle you applied ("values-not-places") and the decision it changed. For example: "passed a database snapshot into the report function instead of a live connection".
+When this principle shaped your work, name the principle you applied ("values-not-places") and the decision it changed. For example: "passed a database snapshot into the report function instead of a live connection".

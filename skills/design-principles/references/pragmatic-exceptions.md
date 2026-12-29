@@ -1,12 +1,3 @@
----
-name: pragmatic-exceptions
-description: >-
-  Use when a programming principle, repo convention, or workflow rule seems
-  to conflict with the task at hand, or before enforcing a rule on someone
-  else's change. Understand and justify the tradeoff rather than enforce a
-  rule regardless of context.
----
-
 # Pragmatic exceptions
 
 ## Heuristics
@@ -26,4 +17,4 @@ description: >-
 - Treating one approved exception as standing permission.
 - Using "pragmatism" to skip verification or review with no stated tradeoff. A justified, recorded branch or CI exception is still allowed.
 
-When this skill shaped your work, name the principle you applied ("pragmatic-exceptions") and the decision it changed. For example: "accepted a breaking config rename because there are no existing installs, and recorded the tradeoff in the PR".
+When this principle shaped your work, name the principle you applied ("pragmatic-exceptions") and the decision it changed. For example: "accepted a breaking config rename because there are no existing installs, and recorded the tradeoff in the PR".

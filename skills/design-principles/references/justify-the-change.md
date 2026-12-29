@@ -1,12 +1,3 @@
----
-name: justify-the-change
-description: >-
-  Use when proposing, implementing, or describing a code, config, or
-  documentation change, including commit messages and PR bodies. State why
-  the change deserves to exist, what problem it solves, how it improves the
-  repo or the user experience, and why the design choices were made.
----
-
 # Justify the change
 
 ## Before writing code
@@ -35,4 +26,4 @@ description: >-
 - Retrofitting a reason after the code is written, then hiding the alternatives you never weighed.
 - Bundling an unjustified extra into a justified change.
 
-When this skill shaped your work, name the principle you applied ("justify-the-change") and the decision it changed. For example: "rewrote the PR body to lead with the user problem the change solves".
+When this principle shaped your work, name the principle you applied ("justify-the-change") and the decision it changed. For example: "rewrote the PR body to lead with the user problem the change solves".

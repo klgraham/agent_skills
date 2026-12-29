@@ -1,12 +1,3 @@
----
-name: flow-and-conveyance
-description: >-
-  Use when connecting services, workers, or components; when replacing
-  direct calls or callback webs; or when choosing queues, channels,
-  buffering, timeouts, or retries. Flow values between parts, and make
-  conveyance a first-class, explicit part of the design.
----
-
 # Flow and conveyance
 
 A system is a machine, and its parts should be about flow, not places: transform values, move them, route them, remember them. Keep those jobs separate.
@@ -36,4 +27,4 @@ Source: Rich Hickey, "The Language of the System" (Clojure/Conj, 2012), for flow
 - Unbounded in-memory queues.
 - Retries on non-idempotent operations.
 
-When this skill shaped your work, name the principle you applied ("flow-and-conveyance") and the decision it changed. For example: "replaced the callback chain with a bounded queue between ingest and indexing".
+When this principle shaped your work, name the principle you applied ("flow-and-conveyance") and the decision it changed. For example: "replaced the callback chain with a bounded queue between ingest and indexing".

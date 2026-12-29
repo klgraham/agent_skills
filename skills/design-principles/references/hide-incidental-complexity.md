@@ -1,13 +1,3 @@
----
-name: hide-incidental-complexity
-description: >-
-  Use when designing a CLI, API, or workflow, when users or agents must
-  stitch together commands, IDs, or shell plumbing to do a routine task, or
-  when deciding whether to add a dependency, feature, rewrite, or abstraction.
-  Make the normal workflow first-class, reuse what exists, and remove what
-  doesn't earn its complexity.
----
-
 # Hide incidental complexity
 
 Users shouldn't need to manufacture UUIDs or reconstruct missing commands with shell plumbing.
@@ -40,4 +30,4 @@ Prefer established libraries and standard-library facilities. Avoid speculative 
 - Speculative configuration, plugin systems, or abstraction layers.
 - Patching `node_modules/`, `vendor/`, or a copied upstream file.
 
-When this skill shaped your work, name the principle you applied ("hide-incidental-complexity") and the decision it changed. For example: "added a `show --by-name` command instead of documenting a `jq` query".
+When this principle shaped your work, name the principle you applied ("hide-incidental-complexity") and the decision it changed. For example: "added a `show --by-name` command instead of documenting a `jq` query".

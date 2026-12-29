@@ -1,13 +1,3 @@
----
-name: simple-not-easy
-description: >-
-  Use when designing or reviewing a module, API, data model, or feature
-  plan, when handed a feature list or bug report, or when a change feels
-  harder than it should. Decomplect interleaved concerns, take the problem
-  apart before composing a solution, and make design decisions instead of
-  leaving every option open.
----
-
 # Simple, not easy
 
 Simple means one role, one concept, not intertwined with anything else. Easy means familiar or close at hand. Optimize for simple, even when easy is right there.
@@ -51,4 +41,4 @@ Source: Rich Hickey, "Design, Composition, and Performance" (QCon San Francisco,
 - Patching a symptom in five places instead of finding the shared cause.
 - Shipping a settings page instead of a decision.
 
-When this skill shaped your work, name the principle you applied ("simple-not-easy") and the decision it changed. For example: "split job scheduling out of the job data before adding retries".
+When this principle shaped your work, name the principle you applied ("simple-not-easy") and the decision it changed. For example: "split job scheduling out of the job data before adding retries".

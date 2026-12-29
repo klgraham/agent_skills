@@ -1,11 +1,3 @@
----
-name: pure-functions
-description: >-
-  Use when writing or refactoring logic that mixes computation with I/O,
-  clocks, randomness, globals, or mutation, or when code is hard to test.
-  Prefer pure functions when useful, as they make testing straightforward.
----
-
 # Pure functions
 
 A pure function returns the same output for the same input and does nothing else. You can test it with a table of inputs and expected outputs, with no setup, mocks, or cleanup.
@@ -30,4 +22,4 @@ A pure function returns the same output for the same input and does nothing else
 
 `values-not-places` covers state as an explicit argument (`(state, input) -> result`), which is the same move at the data layer.
 
-When this skill shaped your work, name the principle you applied ("pure-functions") and the decision it changed. For example: "passed the clock in so the expiry rule became a pure function with a table-driven test".
+When this principle shaped your work, name the principle you applied ("pure-functions") and the decision it changed. For example: "passed the clock in so the expiry rule became a pure function with a table-driven test".

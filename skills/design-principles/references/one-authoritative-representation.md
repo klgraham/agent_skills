@@ -1,12 +1,3 @@
----
-name: one-authoritative-representation
-description: >-
-  Use when adding or changing a schema, type, config key, constant, parser,
-  validator, or data store, or when the same concept appears in more than one
-  place. Give each concept one authoritative representation and derive the
-  rest from it.
----
-
 # One authoritative representation
 
 ## Heuristics
@@ -27,4 +18,4 @@ description: >-
 - Copy-pasting a type into a second package "to avoid a dependency".
 - Wrapper types that add a name but no meaning.
 
-When this skill shaped your work, name the principle you applied ("one-authoritative-representation") and the decision it changed. For example: "imported the version constant from the schema instead of redefining it in the store".
+When this principle shaped your work, name the principle you applied ("one-authoritative-representation") and the decision it changed. For example: "imported the version constant from the schema instead of redefining it in the store".

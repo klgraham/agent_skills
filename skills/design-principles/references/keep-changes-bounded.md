@@ -1,12 +1,3 @@
----
-name: keep-changes-bounded
-description: >-
-  Use when planning, committing, branching, or opening a PR, or when a task
-  starts to grow beyond its original scope. Keep changes coherent, bounded,
-  and reviewable, keep generated output and machine-specific clutter out of
-  history, and defer unrelated extensions to follow-up issues.
----
-
 # Keep changes bounded
 
 ## Heuristics
@@ -27,4 +18,4 @@ description: >-
 - A single commit titled "wip" or "updates" covering several unrelated changes.
 - Expanding a scoped ticket because the extension seemed easy.
 
-When this skill shaped your work, name the principle you applied ("keep-changes-bounded") and the decision it changed. For example: "moved the logging refactor out of the bug fix into a follow-up issue".
+When this principle shaped your work, name the principle you applied ("keep-changes-bounded") and the decision it changed. For example: "moved the logging refactor out of the bug fix into a follow-up issue".
